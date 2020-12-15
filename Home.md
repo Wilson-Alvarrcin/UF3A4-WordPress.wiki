@@ -15,3 +15,8 @@ Aquí el [Link](https://www.apachefriends.org/es/index.html)
 ![Página web XAMPP](https://github.com/Wilson-Alvarrcin/UF3A4-WordPress/blob/main/Pagina%20web.PNG?raw=true)
 
 Una vez estamos en la pagina web podremos escoger la descarga de este con su sistema operativo correspondiente a nuestro ordenador.
+Escojo la versión de Windows 10 en mi caso, lo descargo y procedo a instalar lo.
+
+Apenas comenzar con la instalación me surge el siguiente recuadro:
+
+![Recuadro de aviso](https://github.com/Wilson-Alvarrcin/UF3A4-WordPress/blob/main/instalacion%20XAMPP%201.PNG?raw=true)
