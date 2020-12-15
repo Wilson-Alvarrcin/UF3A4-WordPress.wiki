@@ -20,3 +20,5 @@ Escojo la versión de Windows 10 en mi caso, lo descargo y procedo a instalar lo
 Apenas comenzar con la instalación me surge el siguiente recuadro:
 
 ![Recuadro de aviso](https://github.com/Wilson-Alvarrcin/UF3A4-WordPress/blob/main/instalacion%20XAMPP%201.PNG?raw=true)
+
+Le doy a ok y sigo con la instalación.
