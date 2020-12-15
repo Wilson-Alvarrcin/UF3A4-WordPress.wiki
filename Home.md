@@ -8,4 +8,10 @@ Al tener que cumplir los requisitos del Wordpress para poder realizar la instlac
 Este nos ayudara a cumplir todos los requisitos que nos solicita Wordpress y asi podremos iniciar la instalación.
 
 
-Para poder 
+Para poder Descargar tendremos que acceder a su pagina web oficial.
+
+Aquí el [Link](https://www.apachefriends.org/es/index.html)
+
+![Página web XAMPP](https://github.com/Wilson-Alvarrcin/UF3A4-WordPress/blob/main/Pagina%20web.PNG?raw=true)
+
+Una vez estamos en la pagina web podremos escoger la descarga de este con su sistema operativo correspondiente a nuestro ordenador.
