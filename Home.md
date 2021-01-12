@@ -68,3 +68,14 @@ Una vez se cierre la instalación nos saldrá el panel de control de esta aplica
 ![Panel Control Xampp](https://github.com/Wilson-Alvarrcin/UF3A4-WordPress/blob/main/instalacion%20XAMPP%2011.PNG)
 
 Una vez instalado este programa podemos Empezar la instalación del WordPress en local
+
+Para poder observar si la instalación del Xampp ha sido correcta. Para verificar esto deberemos de iniciar los 3 primeros servicios como se puede ver en la siguiente imagen.
+
+![Xampp Control Panel](https://github.com/Wilson-Alvarrcin/UF3A4-WordPress/blob/main/Pagina%20web%201%20.PNG)
+
+Una vez iniciado estos servicios nos dirigimos al navegador (chrome, firefox, etc.) insertamos la siguiente dirección "localhost."
+si hemos relazado la instalación correctamente nos saldrá la siguiente pagina
+
+![xampp inicio ](https://github.com/Wilson-Alvarrcin/UF3A4-WordPress/blob/main/Pagina%20web%202.PNG)
+
+Esta es la pagina local de nuestra pagina web. Para poder ver detalles mas técnicos o configuración de la misma, debes dirigirte a la opción que esta situada en la parte superior de la izquierda. Con la opción llamada "_phpMyAdmin_"
