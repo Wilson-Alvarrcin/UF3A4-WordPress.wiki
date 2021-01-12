@@ -50,3 +50,17 @@ Una vez vayas a la siguiente pestaña la instalación comenzara
 
 ![Instalando](https://github.com/Wilson-Alvarrcin/UF3A4-WordPress/blob/main/instalacion%20XAMPP%207.PNG)
 
+Dejamos a que termine la instalación
+
+![instalando..](https://github.com/Wilson-Alvarrcin/UF3A4-WordPress/blob/main/instalacion%20XAMPP%208.PNG)
+
+Una vez termine la instalación nos aparecerá la siguiente ventana
+
+![Aviso Firewall](https://github.com/Wilson-Alvarrcin/UF3A4-WordPress/blob/main/instalacion%20XAMPP%209.PNG)
+
+Le permitimos acceso y continuamos. Seguido de dicha ventana nos otra ventana mas relacionada con la instalación del XAMPP que nos dará la opción de abrir el panel de control una vez terminada la instalación.
+Por mi parte marce dicha casilla y después le di a finalizar
+
+![Instalación Completa ](https://github.com/Wilson-Alvarrcin/UF3A4-WordPress/blob/main/instalacion%20XAMPP%2010.PNG)
+
+Una vez se cierre la instalación nos saldrá el panel de control de esta aplicación
