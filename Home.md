@@ -63,4 +63,8 @@ Por mi parte marce dicha casilla y después le di a finalizar
 
 ![Instalación Completa ](https://github.com/Wilson-Alvarrcin/UF3A4-WordPress/blob/main/instalacion%20XAMPP%2010.PNG)
 
-Una vez se cierre la instalación nos saldrá el panel de control de esta aplicación
+Una vez se cierre la instalación nos saldrá el panel de control de esta aplicación que es la siguiente imagen
+
+![Panel Control Xampp](https://github.com/Wilson-Alvarrcin/UF3A4-WordPress/blob/main/instalacion%20XAMPP%2011.PNG)
+
+Una vez instalado este programa podemos Empezar la instalación del WordPress en local
