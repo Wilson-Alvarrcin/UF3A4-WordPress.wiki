@@ -1,11 +1,11 @@
 # Documentación de la instalación 
-Para poder iniciar la instalacion de este, necesitaremos revisar los requisitos necesarios para poder instalar el Wordpress en local.
+Para poder iniciar la instalación de este, necesitaremos revisar los requisitos necesarios para poder instalar el Wordpress en local.
 Como se puede ver en la Imagen, estos son los requisitos del Wordpress para poder realizar la instalación.
 
 (*Imagen*) 
 
-Al tener que cumplir los requisitos del Wordpress para poder realizar la instlación, necesitaremos instalar un programa llamado XAMPP.
-Este nos ayudara a cumplir todos los requisitos que nos solicita Wordpress y asi podremos iniciar la instalación.
+Al tener que cumplir los requisitos del Wordpress para poder realizar la instalación, necesitaremos instalar un programa llamado XAMPP.
+Este nos ayudara a cumplir todos los requisitos que nos solicita Wordpress y así podremos iniciar la instalación.
 
 
 Para poder Descargar tendremos que acceder a su pagina web oficial.
@@ -89,3 +89,41 @@ El  archivo  que nos descarga es una carpeta comprimida.
 
 ![descarga zip](https://github.com/Wilson-Alvarrcin/UF3A4-WordPress/blob/main/Descarga%20online%20%201.PNG)
 
+Una vez descargado nos dirigimos dentro  de la carpeta de Xampp (donde esta instalado) siendo nuestra  ruta final 
+C:\\xampp\htdocs 
+
+Una vez alli  procederemos a Crear una carpeta con el nombre que le queremos dar a nuestro proyecto. en mi caso Wordpress
+
+![pegnado  la carpeta ](https://github.com/Wilson-Alvarrcin/UF3A4-WordPress/blob/main/4.PNG)
+
+Una vez hecho esto,  nos dirigimos al navegador en localhost,  A phpmyadmin para ser mas concretos,  una vez dentro nos dirigimos a la pestaña de Base de Datos y  creamos una base de datos. En mi caso lo he llamado Wordpress.
+
+*Imangen*
+
+Ya hecho esto volvemos al explorador de  ficheros y  dentro  de la carpetea Worrdpress (creada dentro de  htdocs)  descomprimimos el zip. descargado de Wordpress.
+
+![pegnado  la carpeta ](https://github.com/Wilson-Alvarrcin/UF3A4-WordPress/blob/main/4.PNG)
+
+Una vez pegado nos dirigimos a nuestro navegador y escribimos "localhost./(nombre de la carpeta)" pongo nombre de la carpeta  porque depende del nombre que se ha  asignado en la carpeta de hitdocs
+
+Si  hemos realizado los pasos con éxito nos saldrá la siguiente pagina en el navegador
+
+![Wordpress inicio](https://github.com/Wilson-Alvarrcin/UF3A4-WordPress/blob/main/5.PNG)
+
+Aquí configuramos el wordpress para poder iniciarlo y usarlo cómodamente.
+En el nombre de base de datos debemos de poder exactamente la base de datos creada en phpmyadmin  en mi  caso  Wordpress.
+El  nombre de usuario pondremos root y la contraseña la dejamos en blanco.
+Los demás campos  que no hemos abarcado los dejamos por defecto.
+
+![configurando](https://github.com/Wilson-Alvarrcin/UF3A4-WordPress/blob/main/7.PNG)
+
+Después tendrás que configurar un usuario para el acceso al wordpres (muy sencillo) 
+una vez hecho esto finalmente te saldrá la siguiente imagen si todo el proceso de configuración ha sido correcto 
+
+![Lo lograste](https://github.com/Wilson-Alvarrcin/UF3A4-WordPress/blob/main/9.PNG)
+
+y para poder acceder al panel  de Wordpress tendrás que iniciar sesión 
+
+![inicio  sesión ](https://github.com/Wilson-Alvarrcin/UF3A4-WordPress/blob/main/10.PNG)
+
+Y esto es todo. una vez inicies sesión podrás utilizar el wordpress como en navegador, debido  que las interfaces son muy parecidas por no decir casi idénticas 
