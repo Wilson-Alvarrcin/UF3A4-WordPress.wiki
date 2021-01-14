@@ -98,7 +98,7 @@ Una vez alli  procederemos a Crear una carpeta con el nombre que le queremos dar
 
 Una vez hecho esto,  nos dirigimos al navegador en localhost,  A phpmyadmin para ser mas concretos,  una vez dentro nos dirigimos a la pestaña de Base de Datos y  creamos una base de datos. En mi caso lo he llamado Wordpress.
 
-*Imangen*
+![Crear base de datos](https://github.com/Wilson-Alvarrcin/UF3A4-WordPress/blob/main/crear%20base%20de%20datos.PNG)
 
 Ya hecho esto volvemos al explorador de  ficheros y  dentro  de la carpetea Worrdpress (creada dentro de  htdocs)  descomprimimos el zip. descargado de Wordpress.
 
