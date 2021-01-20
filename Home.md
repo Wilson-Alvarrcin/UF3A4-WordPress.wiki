@@ -140,10 +140,15 @@ y para poder acceder al panel  de Wordpress tendrás que iniciar sesión
 Y esto es todo. una vez inicies sesión podrás utilizar el wordpress como en navegador, debido  que las interfaces son muy parecidas por no decir casi idénticas 
 
 Versiones instaladas con el XAMPP (8.0.1 )
+
 PHP (8.0.1 )
+
 MySQL (10.1.0)
+
 Apache (2.4.46)
+
 phpMyAdmin (5.0.4)
+
 # Glosario
 
 ## Back end
