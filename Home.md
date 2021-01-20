@@ -127,3 +127,32 @@ y para poder acceder al panel  de Wordpress tendrás que iniciar sesión
 ![inicio  sesión ](https://github.com/Wilson-Alvarrcin/UF3A4-WordPress/blob/main/10.PNG)
 
 Y esto es todo. una vez inicies sesión podrás utilizar el wordpress como en navegador, debido  que las interfaces son muy parecidas por no decir casi idénticas 
+
+# Glosario
+
+## Back end
+Es la parte de la apliación que el usuario no puede ver. Su función es acceder a la información que se solicita, a través de la aplicación, para luego combinarla y devolverla al usuario. En WordPress se podría expresar como los datos HTML que están ocultos solamente para el desarrollador de la página web.
+
+## Front end
+Es la parte de una aplicación que interactúa con los usuarios, la parte que estos pueden ver. En WordPress se podría expresar como todo lo que el usuario acaba viendo en la página web.
+
+## Database
+Una base de datos permite almacenar mucha información organizadamente para su consulta, realización de búsquedas, nuevo ingreso de datos, etc. En WordPress local sería el MySQL que estamos utilizando gracias a la aplicación XAMPP.
+
+## htdocs
+Es la principal herramienta de trabajo que usa Xampp para que introduzcamos todos los archivos de nuestras páginas web. Si no has cambiado la ruta de instalación de Xampp, la ruta de acceso a esta carpeta es " C:\Xampp\htdocs ".
+
+## PHP
+Es un lenguaje de programación que se utiliza para la creación de páginas web dinámicamente. Éste código se ejecuta al lado del servidor y se inserta dentro del código HTML. En WordPress se podría expresar como la programación que se le puede aplicar a los códigos HTML.
+
+## phpMyAdmin
+Es una herramienta que se ofrece desde los paneles de control cPanel de los alojamientos web de HOSTINET con la que podremos manejar y administrar nuestras bases de datos MySQL. Se pueden crear, eliminar, modificar bases de datos así como gestionar las tablas de las mismas.
+
+## Role
+Es una función principal de un servidor, en un servidor los administradores pueden instalar uno o varios roles. Cada rol puede incluir uno o varios servicios o elementos de instalación opcionales, que seguramente tengas que usar más de uno de estos mismos para que tu servidor realice la función que desees.
+
+## Web Server
+Es un programa que utiliza HTTP para servir los archivos que forman páginas Web a los usuarios, en respuesta a sus solicitudes, que son reenviados por los clientes HTTP de sus ordenadores.
+
+## Widget en WordPress
+Te permiten añadir bloques de texto, imágenes, enlaces, menús y demás contenido en la web de una manera rápida y fácil de editar.
