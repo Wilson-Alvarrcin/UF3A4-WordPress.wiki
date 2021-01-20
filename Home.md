@@ -1,3 +1,14 @@
+# Requisitos para instalar Wordpress en Local
+_Servidor web Apache o compatible._
+
+_Servidor MySQL o MariaDB 5.6 o superior._
+
+_Versión de PHP 7.0 o superior._
+
+_mod_rewrite o similar para URL amigables._
+
+(todo esto se puede conseguir instalando el XAMPP)
+
 # Documentación de la instalación 
 Para poder iniciar la instalación de este, necesitaremos revisar los requisitos necesarios para poder instalar el Wordpress en local.
 Como se puede ver en la Imagen, estos son los requisitos del Wordpress para poder realizar la instalación.
