@@ -183,3 +183,10 @@ Te permiten añadir bloques de texto, imágenes, enlaces, menús y demás conten
 > Texto de ejemplo
 
 ~~KLK WACHIN~~
+`Ejemplo`
+
+```
+git status
+git add
+git commit
+```
